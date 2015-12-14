@@ -1,6 +1,6 @@
 # Training de Drupal 8
 
-Contenido: https://bitbucket.org/rootstack/drupal8_training/wiki/Contenido
+Contenido: https://github.com/HakS/drupal8_training/wiki/Contenido
 
 Algunos settings
 
